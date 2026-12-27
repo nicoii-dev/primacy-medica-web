@@ -20,6 +20,12 @@
   --border: #dbe4ee;
   --input: #cbd5e1;
   --ring: #0f766e;
+  --sage: #a4c4b5;
+  --sage-soft: #a4c4b5;
+  --sage-foreground: #1e3329;
+  --sage-border: #a4c4b5;
+  --sage-shadow: 0 8px 28px -10px rgba(164, 196, 181, 0.55), 0 2px 8px -2px rgba(164, 196, 181, 0.35);
+  --sage-shadow-hover: 0 18px 40px -12px rgba(164, 196, 181, 0.7), 0 4px 12px -3px rgba(164, 196, 181, 0.45);
   --radius: 0.75rem;
 }
 
@@ -43,6 +49,12 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --color-sage: var(--sage);
+  --color-sage-soft: var(--sage-soft);
+  --color-sage-foreground: var(--sage-foreground);
+  --color-sage-border: var(--sage-border);
+  --shadow-sage: var(--sage-shadow);
+  --shadow-sage-lg: var(--sage-shadow-hover);
   --font-sans: var(--font-source-sans);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
@@ -227,8 +239,7 @@ a {
 @media print {
   .site-header,
   .mobile-call-bar,
-  .site-footer,
-  .no-print {
+  .site-footer {
     display: none !important;
   }
 

@@ -12,7 +12,7 @@ export function SiteFooter() {
         <div className="grid gap-10 lg:grid-cols-[1.2fr_2fr]">
           <div className="space-y-4">
             <div className="flex items-center gap-4">
-              <span className="relative block h-20 w-20 overflow-hidden rounded-full border border-teal-100 bg-white shadow-sm">
+              <span className="relative block h-20 w-20 overflow-hidden rounded-full border border-teal-100 bg-white shadow-sage">
                 <Image
                   src="/images/logo.jpg"
                   alt={`${clinic.name} logo`}
@@ -34,7 +34,7 @@ export function SiteFooter() {
                 href={clinic.facebookUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-11 items-center gap-2 rounded-md border border-border bg-white px-4 text-base font-medium text-foreground hover:bg-accent"
+                className="inline-flex min-h-11 items-center gap-2 rounded-md border border-sage-border bg-white px-4 text-base font-medium text-foreground shadow-sage transition-colors hover:border-sage hover:bg-sage-soft hover:text-sage-foreground"
               >
                 <ExternalLink className="h-4 w-4" aria-hidden="true" />
                 Facebook
@@ -43,7 +43,7 @@ export function SiteFooter() {
                 href={clinic.healthspaceUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-11 items-center gap-2 rounded-md border border-border bg-white px-4 text-base font-medium text-foreground hover:bg-accent"
+                className="inline-flex min-h-11 items-center gap-2 rounded-md border border-sage-border bg-white px-4 text-base font-medium text-foreground shadow-sage transition-colors hover:border-sage hover:bg-sage-soft hover:text-sage-foreground"
               >
                 <Globe className="h-4 w-4" aria-hidden="true" />
                 HealthSpace listing

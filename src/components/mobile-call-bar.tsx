@@ -11,17 +11,17 @@ export function MobileCallBar() {
       <div className="mx-auto grid max-w-6xl grid-cols-2 gap-3">
         <a
           href={`tel:${defaultBranch.phoneTel}`}
-          className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-input bg-background px-4 text-base font-medium text-foreground"
+          className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-sage-border bg-white px-4 text-base font-medium text-foreground shadow-sage transition-colors hover:border-sage hover:bg-sage-soft hover:text-sage-foreground"
         >
           <Phone className="h-4 w-4" aria-hidden="true" />
           Call {defaultBranch.shortName}
         </a>
         <Link
-          href="/inquire"
+          href="/contact-us"
           className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-primary px-4 text-base font-medium text-primary-foreground"
         >
           <MessageSquare className="h-4 w-4" aria-hidden="true" />
-          Inquire
+          Contact us
         </Link>
       </div>
     </div>
