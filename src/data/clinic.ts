@@ -14,7 +14,7 @@ export type Branch = {
   email: string;
   // TODO: Confirm the official operating days and shift schedule for this branch with Primacy Medica before publishing.
   shiftSchedule: string;
-  // TODO: Confirm the exact clinic pin with Primacy Medica; these free OpenStreetMap embeds are centered on the verified street/area.
+  // TODO: Confirm the exact clinic pin with Primacy Medica; these free Google Map embeds are centered on the verified branch address/area.
   mapEmbedUrl: string;
   mapLinkUrl: string;
 };
@@ -84,11 +84,11 @@ export const branches: Branch[] = [
     // TODO: Confirm the official operating days and shift schedule for this branch with Primacy Medica before publishing.
     shiftSchedule:
       "Schedule to be confirmed with the clinic. Please call or message the branch before visiting.",
-    // TODO: Confirm the exact clinic pin with Primacy Medica; this free OpenStreetMap embed is centered on Tin-ao, Puerto.
+    // TODO: Confirm the exact clinic pin with Primacy Medica; this free Google Map embed is centered on the verified branch address/area.
     mapEmbedUrl:
-      "https://www.openstreetmap.org/export/embed.html?bbox=124.7408%2C8.4928%2C124.7528%2C8.5008&layer=mapnik&marker=8.4968144%2C124.7467625",
+      "https://www.google.com/maps?q=8.4968144,124.7467625+(Primacy+Medica+Dialysis+Center+Agusan-Puerto)&z=16&output=embed",
     mapLinkUrl:
-      "https://www.openstreetmap.org/?mlat=8.4968144&mlon=124.7467625#map=16/8.4968144/124.7467625",
+      "https://www.google.com/maps/search/?api=1&query=8.4968144,124.7467625",
   },
   {
     slug: "uptown",
@@ -105,11 +105,11 @@ export const branches: Branch[] = [
     // TODO: Confirm the official operating days and shift schedule for this branch with Primacy Medica before publishing.
     shiftSchedule:
       "Schedule to be confirmed with the clinic. Please call or message the branch before visiting.",
-    // TODO: Confirm the exact clinic pin with Primacy Medica; this free OpenStreetMap embed is centered on Masterson Avenue, Upper Carmen.
+    // TODO: Confirm the exact clinic pin with Primacy Medica; this free Google Map embed is centered on the verified branch address/area.
     mapEmbedUrl:
-      "https://www.openstreetmap.org/export/embed.html?bbox=124.6200%2C8.4630%2C124.6340%2C8.4735&layer=mapnik&marker=8.4683175%2C124.6270744",
+      "https://www.google.com/maps?q=8.4683175,124.6270744+(Primacy+Medica+Dialysis+Center+Uptown)&z=16&output=embed",
     mapLinkUrl:
-      "https://www.openstreetmap.org/?mlat=8.4683175&mlon=124.6270744#map=16/8.4683175/124.6270744",
+      "https://www.google.com/maps/search/?api=1&query=8.4683175,124.6270744",
   },
   {
     slug: "initao",
@@ -126,11 +126,11 @@ export const branches: Branch[] = [
     // TODO: Confirm the official operating days and shift schedule for this branch with Primacy Medica before publishing.
     shiftSchedule:
       "Schedule to be confirmed with the clinic. Please call or message the branch before visiting.",
-    // TODO: Confirm the exact clinic pin with Primacy Medica; this free OpenStreetMap embed is centered on Pagahan, Initao.
+    // TODO: Confirm the exact clinic pin with Primacy Medica; this free Google Map embed is centered on the verified branch address/area.
     mapEmbedUrl:
-      "https://www.openstreetmap.org/export/embed.html?bbox=124.2760%2C8.4480%2C124.2960%2C8.4650&layer=mapnik&marker=8.4564261%2C124.2859597",
+      "https://www.google.com/maps?q=8.4564261,124.2859597+(Primacy+Medica+Dialysis+Center+Initao)&z=16&output=embed",
     mapLinkUrl:
-      "https://www.openstreetmap.org/?mlat=8.4564261&mlon=124.2859597#map=16/8.4564261/124.2859597",
+      "https://www.google.com/maps/search/?api=1&query=8.4564261,124.2859597",
   },
 ];
 

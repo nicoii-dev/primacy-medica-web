@@ -236,22 +236,23 @@ export default async function BranchPage({ params }: Props) {
           <Button asChild variant="outline">
             <a href={branch.mapLinkUrl} target="_blank" rel="noopener noreferrer">
               <ExternalLink className="h-4 w-4" aria-hidden="true" />
-              Open in OpenStreetMap
+              Open in Google Maps
             </a>
           </Button>
         </CardHeader>
         <CardContent className="space-y-3">
           <div className="overflow-hidden rounded-xl border border-border bg-slate-100">
             <iframe
-              title={`${branch.name} location on OpenStreetMap`}
+              title={`${branch.name} location on Google Maps`}
               src={branch.mapEmbedUrl}
               className="h-[460px] w-full sm:h-[560px] lg:h-[640px]"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
             />
           </div>
           <p className="text-sm text-muted-foreground">
-            Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer" className="underline hover:text-primary">OpenStreetMap contributors</a>
+            Map display uses Google Maps. Confirm the exact clinic pin and directions with the branch before visiting.
           </p>
         </CardContent>
       </Card>
